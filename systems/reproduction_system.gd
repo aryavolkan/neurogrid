@@ -49,7 +49,6 @@ func _find_mate(creature: Creature) -> Creature:
 	## Find nearest compatible creature within mating range.
 	var nearby := world.find_creatures_in_range(creature.grid_pos, 5)
 	var best_mate: Creature = null
-	var best_dist: int = 999
 
 	var best_score: float = -999.0
 

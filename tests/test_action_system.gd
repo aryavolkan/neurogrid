@@ -238,7 +238,6 @@ func _test_skill_cooldown_blocks() -> void:
 	_setup()
 	var c := _make_creature(Vector2i(10, 10), 50.0)
 	c.body.set_skill_cooldown(6, 10)
-	var health_before := c.body.health
 	c.body.health = 10.0
 	_action._execute_skill(c, 6)  # heal on cooldown
 	_assert_eq(c.body.health, 10.0, "skill blocked by cooldown")

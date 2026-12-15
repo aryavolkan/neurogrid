@@ -127,7 +127,7 @@ func _test_sensor_food_cache_reused_across_receptors() -> void:
 	var dx_val := sensor.get_receptor_value(1, pos, body, 1)
 	_assert_eq(sensor._cached_food_pos, cached_pos_after_first, "food cache reused for dx query")
 
-	var dy_val := sensor.get_receptor_value(2, pos, body, 1)
+	var _dy_val := sensor.get_receptor_value(2, pos, body, 1)
 	_assert_eq(sensor._cached_food_pos, cached_pos_after_first, "food cache reused for dy query")
 
 	_assert_true(dist_val > 0.0, "food dist value correct")
@@ -182,7 +182,7 @@ func _test_sensor_food_cache_range_mismatch_requeues() -> void:
 
 	# Query with different effective range — should re-query
 	# (We can't easily change effective range here, so just verify the mechanism)
-	var result := sensor._get_cached_food(Vector2i(0, 0), 7)
+	var _result := sensor._get_cached_food(Vector2i(0, 0), 7)
 	_assert_true(sensor._cached_food_range == 7, "cache updated when range differs")
 
 

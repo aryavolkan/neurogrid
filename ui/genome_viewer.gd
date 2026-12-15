@@ -129,7 +129,6 @@ func _on_draw() -> void:
 	var usable_width: float = draw_area_size.x - MARGIN * 2
 	var usable_height: float = draw_area_size.y - MARGIN * 2 - 20  # leave room for title
 
-	var num_layers: int = 3 if hidden_nodes.is_empty() else 3
 	var layer_x: Array = []
 	if hidden_nodes.is_empty():
 		layer_x = [MARGIN, MARGIN + usable_width]

@@ -18,3 +18,12 @@ Thumbs.db
 
 # User data
 user://
+
+# Python and experiment tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+wandb/
+*.log

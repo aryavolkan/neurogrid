@@ -109,8 +109,6 @@ func _draw_food_heatmap(ts: int) -> void:
 func _draw_creature_heatmap(ts: int) -> void:
 	# Build density grid using 4x4 cell buckets
 	var cell_size: int = 4
-	var cells_w: int = ceili(float(GameConfig.GRID_WIDTH) / cell_size)
-	var cells_h: int = ceili(float(GameConfig.GRID_HEIGHT) / cell_size)
 	var density: Dictionary = {}  # Vector2i(cell_x, cell_y) -> count
 	var max_density: int = 1
 
